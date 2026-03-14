@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047315362480",
+    "project_id": "encuestaapp-d7968",
+    "storage_bucket": "encuestaapp-d7968.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047315362480:android:1dbd887b63e8d76dad8175",
+        "android_client_info": {
+          "package_name": "com.example.encuestaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqanpGxrSquXQOg73x3fwbebbe3Kv77yw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
